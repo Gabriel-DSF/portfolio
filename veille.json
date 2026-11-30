@@ -1,6 +1,97 @@
 {
-  "updated": "2026-11-29T15:07:32.995Z",
+  "updated": "2026-11-30T18:28:12.257Z",
   "items": [
+    {
+      "title": "Automotive AI Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/automotive-ai-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:30:25.000Z",
+      "summary": "Your weekly roundup of the latest developments in artificial intelligence across the automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Automotive AI…"
+    },
+    {
+      "title": "Automotive Manufacturing Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/automotive-manufacturing-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:29:30.000Z",
+      "summary": "Your weekly roundup of the key developments in automotive manufacturing and materials. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Automotive Manufacturing Newsletter…"
+    },
+    {
+      "title": "Autonomous Mobility Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/autonomous-mobility-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:28:35.000Z",
+      "summary": "Your weekly roundup of the key developments shaping the future of autonomous mobility. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Autonomous Mobility Newsletter –…"
+    },
+    {
+      "title": "China Automotive Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/china-automotive-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:27:40.000Z",
+      "summary": "Your weekly roundup of the key developments shaping China's automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post China Automotive Newsletter – November…"
+    },
+    {
+      "title": "Commercial Vehicle Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/commercial-vehicle-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:26:45.000Z",
+      "summary": "Your weekly roundup of the key developments across the global commercial vehicle industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Commercial Vehicle Newsletter –…"
+    },
+    {
+      "title": "E-Mobility Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/e-mobility-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:25:51.000Z",
+      "summary": "Your weekly roundup of the key developments shaping the future of e-mobility. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post E-Mobility Newsletter – November 30, 2026…"
+    },
+    {
+      "title": "Industry Pulse Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/industry-pulse-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:24:56.000Z",
+      "summary": "Your weekly roundup of the most important developments shaping the global automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post Industry Pulse Newsletter –…"
+    },
+    {
+      "title": "Software-Defined Vehicle Newsletter – November 30, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/software-defined-vehicle-newsletter-november-30-2026/",
+      "source": "Automotive World",
+      "date": "2026-11-30T16:23:01.000Z",
+      "summary": "Your weekly roundup of the key developments shaping automotive software, electronics, and software-defined vehicles. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays. The post…"
+    },
+    {
+      "title": "Whereable.ai raises US$2.26m to advance industrial autonomous driving technology",
+      "url": "https://www.autonomousvehicleinternational.com/news/off-highway/whereable-ai-raises-us2-26m-to-advance-industrial-autonomous-driving-technology.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-11-30T14:37:13.000Z",
+      "summary": "Autonomous driving startup whereable.ai has announced that it has raised US$2.26m in pre-Series A funding from Quad Ventures, LOTTE Ventures and the Korea Credit Guarantee Fund (KODIT). The round brings its total…"
+    },
+    {
+      "title": "DEKRA certifies WeRide’s vehicle software update management processes",
+      "url": "https://www.autonomousvehicleinternational.com/news/legislation/dekra-certifies-werides-vehicle-software-update-management-processes.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-11-30T14:16:38.000Z",
+      "summary": "WeRide has become the first autonomous driving company to receive ISO 24089 certification for road vehicle software update engineering, following an assessment by independent testing and certification organization…"
+    },
+    {
+      "title": "INTERVIEW: Xylon at CES 2027 – Beyond data logging, toward physical AI",
+      "url": "https://www.autonomousvehicleinternational.com/features/interview-xylon-at-ces-2027-beyond-data-logging-toward-physical-ai.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-11-30T14:08:36.000Z",
+      "summary": "Xylon‘s Jura Ivanovic, product director, logging and HIL, discusses the company’s plans ahead of CES 2027 in Las Vegas What will you be exhibiting at next year’s CES? Xylon’s flexible data logging and HIL testing…"
+    },
+    {
+      "title": "Nuro, Uber and Lucid begin driverless robotaxi testing in California",
+      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/nuro-uber-and-lucid-begin-driverless-robotaxi-testing-in-california.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-11-30T12:00:59.000Z",
+      "summary": "Nuro, Lucid Group and Uber Technologies have announced the start of fully driverless testing on public roads across the San Francisco Bay Area. The companies have stated that employee rides in driverless vehicles will…"
+    },
+    {
+      "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+      "source": "The Guardian",
+      "date": "2026-11-30T06:00:30.000Z",
+      "summary": "His nerve-racking ride showed why automated taxis are being pulled from US freeways. Yet plans for the capital’s labyrinthine streets are still forging ahead Over the past 20 years, tens of billions of dollars have been…"
+    },
     {
       "title": "From Estonia to the world: Making autonomous mobility work",
       "url": "https://www.autonomousvehicleinternational.com/opinion/from-estonia-to-the-world-making-autonomous-mobility-work.html",
@@ -30,39 +121,11 @@
       "summary": "The January 2027 issue is now available online! Packed full of news, interviews and features, including: COVER STORY – Mapping : As maps become an increasingly shared source of data for drivers and autonomous vehicles,…"
     },
     {
-      "title": "California DMV ban leads Waymo to pause freeway services",
-      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/california-dmv-ban-leads-waymo-to-pause-freeway-services.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-11-23T12:36:27.000Z",
-      "summary": "Waymo has temporarily suspended its driverless taxi services on freeways across the US following a series of traffic incidents involving its autonomous vehicles, according to Reuters and the Associated Press (AP). The…"
-    },
-    {
-      "title": "From SDVs to AI-defined vehicles: key takeaways from ASAM International Conference 2026",
-      "url": "https://www.autonomousvehicleinternational.com/news/testing/from-sdvs-to-ai-defined-vehicles-key-takeaways-from-asam-international-conference-2026.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-11-23T11:36:01.000Z",
-      "summary": "The House of Communication in Munich provided the ideal setting for ASAM’s biennial International Conference 2026 (November 4-5), where global industry experts across disciplines in the automotive value chain gathered…"
-    },
-    {
-      "title": "Aptiv combines AI, sensor fusion and scalable architecture in new ADAS platform",
-      "url": "https://www.autonomousvehicleinternational.com/news/adas/aptiv-combines-ai-sensor-fusion-and-scalable-architecture-in-new-adas-platform.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-11-20T12:25:33.000Z",
-      "summary": "Aptiv has launched the Aptiv PRISM (Perception & Reasoning for Intelligent, Safe Mobility) platform for next-generation ADAS. According to the company, the platform empowers auto makers to fully leverage advanced AI…"
-    },
-    {
       "title": "Waymo pulls driverless taxis from freeways across the US after California ban",
       "url": "https://www.theguardian.com/technology/2026/nov/18/waymo-pulls-driverless-taxis-us-freeways",
       "source": "The Guardian",
       "date": "2026-11-18T22:05:49.000Z",
       "summary": "The autonomous driving company suspended driverless taxi rides on US highways days after California banned the vehicles on its own freeways Waymo has stopped offering driverless taxi rides on freeways across the US…"
-    },
-    {
-      "title": "Uber begins supervised robotaxi trials with Momenta in Germany",
-      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/uber-begins-supervised-robotaxi-trials-with-momenta-in-germany.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-11-18T14:30:46.000Z",
-      "summary": "Riders in Munich, Germany, can now be offered supervised autonomous journeys through the Uber app as part of a new pilot program. Developed by Uber and Momenta, the trial will see autonomous vehicles operate with a…"
     },
     {
       "title": "California bans Waymo self-driving cars from freeways",
@@ -105,13 +168,6 @@
       "source": "The Guardian",
       "date": "2026-10-14T13:11:35.000Z",
       "summary": "Company hails first step in rolling out technology across UK as first autonomous vehicles take to city’s streets Uber has begun a trial of autonomous vehicles on the streets of Manchester as it looks to bring robotaxis…"
-    },
-    {
-      "title": "Why I can’t wait to get into a driverless car | Letters",
-      "url": "https://www.theguardian.com/technology/2026/sep/16/why-i-cant-wait-to-get-into-a-driverless-car",
-      "source": "The Guardian",
-      "date": "2026-09-16T16:16:05.000Z",
-      "summary": "Lars Janssen says self-driving vehicles would be a boon for him as he has an eye condition and can’t drive, in response to an article by Adrian Chiles. Plus letters from Richard Connell and Michael Fuller Adrian Chiles…"
     }
   ]
 }
