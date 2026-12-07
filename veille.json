@@ -1,19 +1,75 @@
 {
-  "updated": "2026-12-06T15:18:11.532Z",
+  "updated": "2026-12-07T18:33:40.649Z",
   "items": [
     {
-      "title": "Waymo in talks on employee share sale at around US$140bn",
-      "url": "https://www.automotiveworld.com/news/waymo-in-talks-on-employee-share-sale-at-around-us140bn/",
+      "title": "Tesla-SpaceX merger talks cancelled over valuation issues",
+      "url": "https://www.automotiveworld.com/analysis/tesla-spacex-merger-talks-cancelled-over-valuation-issues/",
       "source": "Automotive World",
-      "date": "2026-12-04T18:36:18.000Z",
-      "summary": "A modest step-up on February's valuation suggests investors see Waymo's freeway problems as fixable rather than fundamental The post Waymo in talks on employee share sale at around US$140bn appeared first on Automotive…"
+      "date": "2026-12-07T17:04:37.000Z",
+      "summary": "The Tesla-SpaceX merger breakdown officially broke down over valuation disputes, although unspecified \"other\" issues were present. By Will Girling The post Tesla-SpaceX merger talks cancelled over valuation issues…"
     },
     {
-      "title": "Tesla prepares wider assisted driving launch in China",
-      "url": "https://www.automotiveworld.com/news/tesla-prepares-wider-assisted-driving-launch-in-china/",
+      "title": "Automotive AI Newsletter – December 7, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/automotive-ai-newsletter-december-7-2026/",
       "source": "Automotive World",
-      "date": "2026-12-04T18:34:53.000Z",
-      "summary": "Elon Musk hopes Tesla Assisted Driving will win approval in China and the EU this month, as China sales fall 15% this year The post Tesla prepares wider assisted driving launch in China appeared first on Automotive…"
+      "date": "2026-12-07T16:30:21.000Z",
+      "summary": "Your weekly roundup of the latest developments in artificial intelligence across the automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Automotive AI…"
+    },
+    {
+      "title": "Automotive Manufacturing Newsletter – December 7, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/automotive-manufacturing-newsletter-december-7-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-07T16:29:50.000Z",
+      "summary": "Your weekly roundup of the key developments in automotive manufacturing and materials. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Automotive Manufacturing Newsletter…"
+    },
+    {
+      "title": "Autonomous Mobility Newsletter – December 7, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/autonomous-mobility-newsletter-december-7-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-07T16:28:55.000Z",
+      "summary": "Your weekly roundup of the key developments shaping the future of autonomous mobility. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Autonomous Mobility Newsletter –…"
+    },
+    {
+      "title": "China Automotive Newsletter – December 7, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/china-automotive-newsletter-december-7-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-07T16:27:58.000Z",
+      "summary": "Your weekly roundup of the key developments shaping China's automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post China Automotive Newsletter – December 7,…"
+    },
+    {
+      "title": "Commercial Vehicle Newsletter – December 7, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/commercial-vehicle-newsletter-december-7-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-07T16:26:03.000Z",
+      "summary": "Your weekly roundup of the key developments across the global commercial vehicle industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Commercial Vehicle Newsletter –…"
+    },
+    {
+      "title": "E-Mobility Newsletter – December 7, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/e-mobility-newsletter-december-7-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-07T16:25:07.000Z",
+      "summary": "Your weekly roundup of the key developments shaping the future of e-mobility. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post E-Mobility Newsletter – December 7, 2026…"
+    },
+    {
+      "title": "Industry Pulse Newsletter – December 7, 2026",
+      "url": "https://www.automotiveworld.com/newsletters/industry-pulse-newsletter-december-7-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-07T16:24:12.000Z",
+      "summary": "Your weekly roundup of the most important developments shaping the global automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Industry Pulse Newsletter –…"
+    },
+    {
+      "title": "Swedish research project tests electric tracked autonomous vehicle in winter conditions",
+      "url": "https://www.autonomousvehicleinternational.com/news/testing/swedish-research-project-tests-electric-tracked-autonomous-vehicle-in-winter-conditions.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-07T12:56:10.000Z",
+      "summary": "Between December 1 and 3, a self-driving, electrified tracked vehicle was tested in Hällnäs and Vindeln in Västerbotten as part of a research project led by the Swedish National Road and Transport Research Institute…"
+    },
+    {
+      "title": "Keolis and Renault launch autonomous shuttle service in France",
+      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/keolis-and-renault-launch-autonomous-shuttle-service-in-france.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-07T12:17:40.000Z",
+      "summary": "Keolis and Renault Group have launched an autonomous transportation service in France, with residents of and visitors to the town of Châteauroux now able to travel on self-driving shuttles connecting the SNCF railway…"
     },
     {
       "title": "Empiric Earth launches open weight autonomy and safety model trained on 110,000 hours of video",
@@ -23,13 +79,6 @@
       "summary": "Empiric Earth has released BADAS 3, an AI model designed to improve vehicle safety and autonomous driving, for anyone to download and use via Hugging Face. Trained on real-world driving videos, the model predicts…"
     },
     {
-      "title": "Tesla loses tentative ruling in CA racial bias lawsuit",
-      "url": "https://www.automotiveworld.com/news/tesla-loses-tentative-ruling-in-ca-racial-bias-lawsuit/",
-      "source": "Automotive World",
-      "date": "2026-12-04T14:34:10.000Z",
-      "summary": "Tesla, which denies wrongdoing, could face millions in damages after a judge sided with California's civil rights agency The post Tesla loses tentative ruling in CA racial bias lawsuit appeared first on Automotive World…"
-    },
-    {
       "title": "Kodiak AI publishes 2026 safety assessment ahead of launching unsupervised autonomous highway operations",
       "url": "https://www.autonomousvehicleinternational.com/news/safety/kodiak-ai-publishes-2026-safety-assessment-ahead-of-launching-unsupervised-autonomous-highway-operations.html",
       "source": "ADAS & autonomous Vehicle",
@@ -37,46 +86,11 @@
       "summary": "The Kodiak AI 2026 Voluntary Safety Self-Assessment (VSSA) provides a comprehensive overview of the company’s approach to developing and deploying safe autonomous driving technology as it prepares to launch commercial…"
     },
     {
-      "title": "BYD progresses sodium-ion in growing ESS play",
-      "url": "https://www.automotiveworld.com/news/byd-progresses-sodium-ion-in-growing-ess-play/",
-      "source": "Automotive World",
-      "date": "2026-12-04T14:29:26.000Z",
-      "summary": "BYD's fire test result reflects sodium-ion's present strengths, safety and longevity, which are better-suited to ESS. By Stewart Burnett The post BYD progresses sodium-ion in growing ESS play appeared first on…"
-    },
-    {
-      "title": "One million vehicles later",
+      "title": "OPINION: One million vehicle movements later",
       "url": "https://www.autonomousvehicleinternational.com/opinion/one-million-vehicles-later.html",
       "source": "ADAS & autonomous Vehicle",
       "date": "2026-12-04T12:47:59.000Z",
-      "summary": "Having reached one million automated vehicle movements across four BMW Group plants, Embotech explains how its technology has evolved from a pilot into reliable, scalable series production, and what it takes to maintain…"
-    },
-    {
-      "title": "Tariffs reportedly push Audi to consider US exit contingency",
-      "url": "https://www.automotiveworld.com/analysis/tariffs-prompt-audi-to-consider-us-exit-contingency/",
-      "source": "Automotive World",
-      "date": "2026-12-04T12:32:59.000Z",
-      "summary": "If its proposed site in Georgia couldn't go ahead, Audi is reportedly strained enough by US operations that it would consider exiting. By Will Girling The post Tariffs reportedly push Audi to consider US exit…"
-    },
-    {
-      "title": "Toyota targets €1.5bn a year from selling new ICE",
-      "url": "https://www.automotiveworld.com/news/toyota-targets-e1-5bn-a-year-from-selling-new-ice/",
-      "source": "Automotive World",
-      "date": "2026-12-04T10:26:35.000Z",
-      "summary": "Toyota aims to earn €1.5bn a year from selling engines and hybrid systems to other carmakers by 2032, with deliveries from 2027 The post Toyota targets €1.5bn a year from selling new ICE appeared first on Automotive…"
-    },
-    {
-      "title": "UK CV output falls 22.9% despite rise in export demand",
-      "url": "https://www.automotiveworld.com/news/uk-cv-output-falls-22-9-despite-rise-in-export-demand/",
-      "source": "Automotive World",
-      "date": "2026-12-04T10:17:56.000Z",
-      "summary": "Nine in ten UK-built commercial vehicle exports go to the EU, making Made in Europe inclusion and rules of origin critical, says SMMT The post UK CV output falls 22.9% despite rise in export demand appeared first on…"
-    },
-    {
-      "title": "Toyota to halve cash reserves to JP¥7tr in SDV spend",
-      "url": "https://www.automotiveworld.com/news/toyota-to-halve-cash-reserves-to-jp%c2%a57tr-in-sdv-spend/",
-      "source": "Automotive World",
-      "date": "2026-12-04T09:58:49.000Z",
-      "summary": "Toyota will put part of its JP¥15tr cash reserve into software-defined vehicles, autonomous driving and robotics The post Toyota to halve cash reserves to JP¥7tr in SDV spend appeared first on Automotive World ."
+      "summary": "Having reached one million automated vehicle movements across four BMW Group plants, Embotech’s COO, Giorgio Corbellini, explains how its technology has evolved from a pilot into reliable, scalable series production,…"
     },
     {
       "title": "PlusAI and T2 to bring Level 4 autonomous trucks to Japan",
@@ -98,20 +112,6 @@
       "source": "ADAS & autonomous Vehicle",
       "date": "2026-11-30T14:37:13.000Z",
       "summary": "Autonomous driving startup Whereable.ai has announced that it has raised US$2.26m in pre-Series A funding from Quad Ventures, LOTTE Ventures and the Korea Credit Guarantee Fund (KODIT). The round brings its total…"
-    },
-    {
-      "title": "DEKRA certifies WeRide’s vehicle software update management processes",
-      "url": "https://www.autonomousvehicleinternational.com/news/legislation/dekra-certifies-werides-vehicle-software-update-management-processes.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-11-30T14:16:38.000Z",
-      "summary": "WeRide has become the first autonomous driving company to receive ISO 24089 certification for road vehicle software update engineering, following an assessment by independent testing and certification organization…"
-    },
-    {
-      "title": "INTERVIEW: Xylon at CES 2027 – Beyond data logging, toward physical AI",
-      "url": "https://www.autonomousvehicleinternational.com/features/interview-xylon-at-ces-2027-beyond-data-logging-toward-physical-ai.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-11-30T14:08:36.000Z",
-      "summary": "Xylon‘s Jura Ivanovic, product director, logging and HIL, discusses the company’s plans ahead of CES 2027 in Las Vegas, Nevada What will you be exhibiting at next year’s CES? Xylon’s flexible data logging and HIL…"
     },
     {
       "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
