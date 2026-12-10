@@ -1,19 +1,82 @@
 {
-  "updated": "2026-12-09T20:00:19.804Z",
+  "updated": "2026-12-10T22:00:00.672Z",
   "items": [
     {
-      "title": "Automotive World Magazine – December 2026",
-      "url": "https://www.automotiveworld.com/magazine/automotive-world-magazine-december-2026/",
+      "title": "Automotive AI Intelligence Brief – December 10, 2026",
+      "url": "https://www.automotiveworld.com/intelligence-briefs/automotive-ai-intelligence-brief-december-10-2026/",
       "source": "Automotive World",
-      "date": "2026-12-09T19:32:37.000Z",
-      "summary": "Automotive World Magazine features the best and sharpest Automotive World content, curated specifically to help you understand the future of mobility The post Automotive World Magazine – December 2026 appeared first on…"
+      "date": "2026-12-10T16:30:08.000Z",
+      "summary": "Essential weekly analysis of developments shaping the future of artificial intelligence across the automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post…"
     },
     {
-      "title": "Ford to spread Fathom production methods across line-up",
-      "url": "https://www.automotiveworld.com/intelligence/ford-to-spread-fathom-production-methods-across-line-up/",
+      "title": "Automotive Manufacturing Intelligence Brief – December 10, 2026",
+      "url": "https://www.automotiveworld.com/intelligence-briefs/automotive-manufacturing-intelligence-brief-december-10-2026/",
       "source": "Automotive World",
-      "date": "2026-12-09T15:35:36.000Z",
-      "summary": "Ford has built the first five Fathom prototypes at Louisville, as LFP cells from Marshall and Shelbyville unicastings arrive. By Stewart Burnett The post Ford to spread Fathom production methods across line-up appeared…"
+      "date": "2026-12-10T16:29:12.000Z",
+      "summary": "Essential weekly analysis of developments shaping the future of automotive manufacturing and materials. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Automotive…"
+    },
+    {
+      "title": "Autonomous Mobility Intelligence Brief – December 10, 2026",
+      "url": "https://www.automotiveworld.com/intelligence-briefs/autonomous-mobility-intelligence-brief-december-10-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-10T16:28:16.000Z",
+      "summary": "Essential weekly analysis of developments shaping the future of autonomous mobility. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Autonomous Mobility Intelligence Brief…"
+    },
+    {
+      "title": "China Automotive Intelligence Brief – December 10, 2026",
+      "url": "https://www.automotiveworld.com/intelligence-briefs/china-automotive-intelligence-brief-december-10-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-10T16:27:20.000Z",
+      "summary": "Essential weekly analysis of developments shaping the future of China's automotive industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post China Automotive Intelligence…"
+    },
+    {
+      "title": "Commercial Vehicle Intelligence Brief – December 10, 2026",
+      "url": "https://www.automotiveworld.com/intelligence-briefs/commercial-vehicle-intelligence-brief-december-10-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-10T16:26:24.000Z",
+      "summary": "Essential weekly analysis of developments shaping the future of the global commercial vehicle industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Commercial Vehicle…"
+    },
+    {
+      "title": "Industry Pulse Intelligence Brief – December 10, 2026",
+      "url": "https://www.automotiveworld.com/intelligence-briefs/industry-pulse-intelligence-brief-december-10-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-10T16:24:24.000Z",
+      "summary": "Essential weekly analysis of developments shaping the global automotive and mobility industry. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The post Industry Pulse Intelligence…"
+    },
+    {
+      "title": "Software-Defined Vehicle Intelligence Brief – December 10, 2026",
+      "url": "https://www.automotiveworld.com/intelligence-briefs/software-defined-vehicle-intelligence-brief-december-10-2026/",
+      "source": "Automotive World",
+      "date": "2026-12-10T16:23:28.000Z",
+      "summary": "Essential weekly analysis of developments shaping the future of automotive software, electronics and software-defined vehicles. Part of the Automotive World Intelligence Feed. News on Mondays. Analysis on Thursdays The…"
+    },
+    {
+      "title": "Stellantis absorbs Marelli staff as Italy gloom continues",
+      "url": "https://www.automotiveworld.com/analysis/stellantis-absorbs-marelli-staff-as-italy-gloom-continues/",
+      "source": "Automotive World",
+      "date": "2026-12-10T14:57:46.000Z",
+      "summary": "Stellantis is taking on around 1,600 Marelli workers, but the work they depend on is its own Italian output, which remains fragile. By Stewart Burnett The post Stellantis absorbs Marelli staff as Italy gloom continues…"
+    },
+    {
+      "title": "AI4AR Concept Group launched to develop AUTOSAR AI standardization concepts",
+      "url": "https://www.autonomousvehicleinternational.com/news/legislation/ai4ar-concept-group-launched-to-develop-autosar-ai-standardization-concepts.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-10T14:05:00.000Z",
+      "summary": "Virtual Vehicle is leading a new AUTOSAR (AUTomotive Open System ARchitecture) concept group focused on integrating artificial intelligence and machine learning into the AUTOSAR standard. The initiative aims to…"
+    },
+    {
+      "title": "FocalPoint launches second-generation S-GNSS Auto positioning software",
+      "url": "https://www.autonomousvehicleinternational.com/news/localization-gnss/focalpoint-launches-second-generation-s-gnss-auto-positioning-software.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-10T09:52:53.000Z",
+      "summary": "FocalPoint has launched S-GNSS Auto Gen 2, the latest version of its satellite positioning software for automotive applications. The updated software offers greater flexibility and wider signal support, and is now…"
+    },
+    {
+      "title": "dSPACE demonstrates AI-led automation of automotive testing",
+      "url": "https://www.autonomousvehicleinternational.com/news/ai-sensor-fusion/dspace-demonstrates-ai-led-automation-of-automotive-testing.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-10T09:21:20.000Z",
+      "summary": "AI can do much more than just assist developers with individual tasks. dSPACE is showcasing a specification-driven, agent-based workflow in which AI supports the entire process, from requirements through development to…"
     },
     {
       "title": "Level 4 Robocar enters series production at VinFast plant",
@@ -21,48 +84,6 @@
       "source": "ADAS & autonomous Vehicle",
       "date": "2026-12-09T13:07:28.000Z",
       "summary": "Tensor has reached start of production (SOP) for its Robocar, an autonomous vehicle designed for both private ownership and robotaxi operations. Series production began on November 28 at VinFast’s manufacturing plant in…"
-    },
-    {
-      "title": "Asset sale flatters VW cash flow, but core issues persist",
-      "url": "https://www.automotiveworld.com/analysis/asset-sale-flatters-vw-cash-flow-but-core-issues-persist/",
-      "source": "Automotive World",
-      "date": "2026-12-09T12:41:51.000Z",
-      "summary": "Selling its Everllence stake provides VW a welcome cash flow boost, although downgraded sales revenue suggests persistent core issues. By Will Girling The post Asset sale flatters VW cash flow, but core issues persist…"
-    },
-    {
-      "title": "EU deal widens Made in Europe to UK, Japan, Korea",
-      "url": "https://www.automotiveworld.com/news/eu-deal-widens-made-in-europe-to-uk-japan-korea/",
-      "source": "Automotive World",
-      "date": "2026-12-09T12:17:49.000Z",
-      "summary": "European Parliament lawmakers have agreed to treat UK-built EVs and non-battery parts from Japan and South Korea as Made in Europe. By Stewart Burnett The post EU deal widens Made in Europe to UK, Japan, Korea appeared…"
-    },
-    {
-      "title": "GM’s Mary Barra says she is not ready to retire yet",
-      "url": "https://www.automotiveworld.com/news/gms-mary-barra-says-she-is-not-ready-to-retire-yet/",
-      "source": "Automotive World",
-      "date": "2026-12-09T09:10:36.000Z",
-      "summary": "Sterling Anderson remains a leading candidate to succeed Barra, with GM's eyes-off Super Cruise due in 2028 as his main test. By Stewart Burnett The post GM’s Mary Barra says she is not ready to retire yet appeared…"
-    },
-    {
-      "title": "Renault secures French lithium as Arverne project advances",
-      "url": "https://www.automotiveworld.com/news/renault-secures-french-lithium-as-arverne-project-advances/",
-      "source": "Automotive World",
-      "date": "2026-12-09T09:01:53.000Z",
-      "summary": "Lithium de France aims for 27,000 tonnes of lithium carbonate a year by 2033, enough for around 800,000 EVs, plus geothermal heat. By Stewart Burnett The post Renault secures French lithium as Arverne project advances…"
-    },
-    {
-      "title": "Toyota to build electric Hilux in Argentina from 2027",
-      "url": "https://www.automotiveworld.com/news/toyota-to-build-electric-hilux-in-argentina-from-2027/",
-      "source": "Automotive World",
-      "date": "2026-12-09T09:00:36.000Z",
-      "summary": "Toyota has started ninth-generation Hilux production at Zárate, Argentina, adding a battery-electric version from March 2027 The post Toyota to build electric Hilux in Argentina from 2027 appeared first on Automotive…"
-    },
-    {
-      "title": "Genesis 2.0 could cut WeRide city launches to three months",
-      "url": "https://www.automotiveworld.com/news/genesis-2-0-could-cut-weride-city-launches-to-three-months/",
-      "source": "Automotive World",
-      "date": "2026-12-09T08:36:11.000Z",
-      "summary": "WeRide joins Waymo, Wayve and Nvidia in betting on generative world models to find edge cases faster than real-world testing. By Stewart Burnett The post Genesis 2.0 could cut WeRide city launches to three months…"
     },
     {
       "title": "Swedish research project tests electrified tracked autonomous vehicle in winter conditions",
@@ -91,27 +112,6 @@
       "source": "ADAS & autonomous Vehicle",
       "date": "2026-12-04T14:30:37.000Z",
       "summary": "The Kodiak AI 2026 Voluntary Safety Self-Assessment (VSSA) provides a comprehensive overview of the company’s approach to developing and deploying safe autonomous driving technology as it prepares to launch commercial…"
-    },
-    {
-      "title": "OPINION: One million vehicle movements later",
-      "url": "https://www.autonomousvehicleinternational.com/opinion/one-million-vehicles-later.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-04T12:47:59.000Z",
-      "summary": "Embotech reached a production milestone in October of one million automated vehicle movements across four BMW Group plants. COO Giorgio Corbellini explains how its technology has evolved from a pilot into reliable,…"
-    },
-    {
-      "title": "PlusAI and T2 to bring Level 4 autonomous trucks to Japan",
-      "url": "https://www.autonomousvehicleinternational.com/news/trucks/plusai-and-t2-to-bring-level-4-autonomous-trucks-to-japan.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-04T07:41:56.000Z",
-      "summary": "Physical AI company Plus AI, which develops AI-native technology that trains and operates autonomous vehicles, has entered a commercial agreement with Japanese autonomous trucking company T2 to bring self-driving trucks…"
-    },
-    {
-      "title": "Zoox expands robotaxi service in San Francisco",
-      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/zoox-expands-robotaxi-service-in-san-francisco.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-02T15:53:01.000Z",
-      "summary": "Zoox has expanded its robotaxi service across nearly all of San Francisco’s 7×7 area, adding neighborhoods including Parkmerced, Bayview, Sunset, Richmond, West Portal, Presidio, Haight and Bernal Heights. The expansion…"
     },
     {
       "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
