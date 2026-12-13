@@ -156,13 +156,24 @@ const SITE = {
       },
       {
         slug: "projet-reseau",
-        category: ["BTS SIO", "Reseau"],
-        title: "[Titre d’un second projet]",
-        description: "[À compléter]",
-        image: "",
+        category: ["BTS SIO", "Développement"],
+        title: "Malaware",
+        description: "Site de prévention qui simule trois malwares sans aucun risque",
+        image: "./src/malaware.png",
         imageAlt: "",
-        tags: ["[Technologie 1]"],
-        links: [{ type: "doc", label: "Documentation", href: "" }],
+        tags: ["HTML","CSS","JavaScript"],
+         links: [
+          {
+            type: "site",
+            label: "Voir le site",
+            href: "https://kiouky.github.io/Malaware/",
+          },
+          {
+            type: "code",
+            label: "Code",
+            href: "https://github.com/Kiouky/Malaware",
+          },
+        ],
       },
       {
         slug: "adminboard",
