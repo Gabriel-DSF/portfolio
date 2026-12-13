@@ -105,24 +105,26 @@ const RENDERERS = {
   },
 
   veille(S) {
-    const V = S.veille;
+    const V = S.veille, subs = V.subjects || [];
     const list = (arr) => `<ul class="plain">${each(arr, (x) => `<li>${x.url ? link(x.url, t(x.name), external(x.url)) : t(x.name)}</li>`)}</ul>`;
-    return `${head(V.title, V.intro)}
-    <div class="veille-inner">
+    const tabs = subs.length > 1
+      ? `<div class="filters" role="group" aria-label="Choisir un sujet de veille">${each(subs, (s, i) => `<button type="button" data-tab="${i}" aria-pressed="${i === 0}">${t(s.name)}</button>`)}</div>`
+      : "";
+    const entry = (e) => `<article class="entry">
+        <p class="meta">${t(e.date)} · ${t(e.source)}</p>
+        <h3>${t(e.title)}</h3><p>${t(e.summary)}</p>
+        ${e.url ? `<p class="links">${link(e.url, `<i class="${ICON.site}"></i> Lire l’article`, external(e.url))}</p>` : ""}
+      </article>`;
+    const panels = each(subs, (s, i) => `<div class="veille-inner"${i ? " hidden" : ""}>
       <aside class="veille-card">
         <p class="meta">${esc(V.subjectLabel)}</p>
-        <h3>${t(V.subject)}</h3><p>${t(V.why)}</p>
-        <h4>${esc(V.toolsTitle)}</h4>${list(V.tools)}
-        <h4>${esc(V.sourcesTitle)}</h4>${list(V.sources)}
+        <h3>${t(s.name)}</h3><p>${t(s.why)}</p>
+        <h4>${esc(V.toolsTitle)}</h4>${list(s.tools)}
+        <h4>${esc(V.sourcesTitle)}</h4>${list(s.sources)}
       </aside>
-      <div class="feed"><h3 class="feed-title">${esc(V.entriesTitle)}</h3>
-        ${each(V.entries, (e) => `<article class="entry">
-          <p class="meta">${t(e.date)} · ${t(e.source)}</p>
-          <h3>${t(e.title)}</h3><p>${t(e.summary)}</p>
-          ${e.url ? `<p class="links">${link(e.url, `<i class="${ICON.site}"></i> Lire l’article`, external(e.url))}</p>` : ""}
-        </article>`)}
-      </div>
-    </div>`;
+      <div class="feed"><h3 class="feed-title">${esc(V.entriesTitle)}</h3>${each(s.entries, entry)}</div>
+    </div>`);
+    return `${head(V.title, V.intro)}${tabs}${panels}`;
   },
 
   contact(S) {
@@ -149,7 +151,7 @@ function build() {
     SITE.nav[s.dataset.render] ? `<a href="#${s.id}">/${esc(SITE.nav[s.dataset.render])}</a>` : "");
   document.getElementById("footer").innerHTML = `<p>${esc(SITE.footer)}</p><a href="#top">Retour en haut</a>`;
   // filtres de projets
-  const filters = document.querySelector(".filters");
+  const filters = document.querySelector("#projets .filters");
   if (filters) filters.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -157,6 +159,14 @@ function build() {
     document.querySelectorAll(".project").forEach((card) => {
       card.hidden = b.dataset.filter && !card.dataset.category.split("|").includes(b.dataset.filter);
     });
+  });
+  // onglets de la veille (un panneau par sujet)
+  const tabs = document.querySelector("#veille .filters");
+  if (tabs) tabs.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    tabs.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    document.querySelectorAll("#veille .veille-inner").forEach((panel, i) => { panel.hidden = String(i) !== b.dataset.tab; });
   });
 }
 
@@ -243,22 +253,25 @@ async function typeTerminal() {
 
 /* ---------- Veille : articles récupérés automatiquement (veille.json) ---------- */
 async function loadFeed() {
-  const V = SITE.veille, box = document.querySelector("#veille .feed");
-  if (!box || !V.feedsFile || !(V.feeds || []).some((f) => f.url)) return;
+  const V = SITE.veille, subs = V.subjects || [];
+  if (!V.feedsFile || !subs.some((s) => (s.feeds || []).some((f) => f.url))) return;
   try {
     const res = await fetch(V.feedsFile, { cache: "no-cache" });
     if (!res.ok) return;
     const { updated, items } = await res.json();
-    const shown = (items || []).slice(0, V.autoCount || 6);
-    if (!shown.length) return;
     const fr = (d) => (d ? new Date(d).toLocaleDateString("fr-FR") : "");
-    box.insertAdjacentHTML("beforeend",
-      `<h3 class="feed-title">${esc(V.autoTitle)}${updated ? ` · mis à jour le ${fr(updated)}` : ""}</h3>` +
-      each(shown, (e) => `<article class="entry auto">
-        <p class="meta">${esc(fr(e.date))} · ${esc(e.source)}</p>
-        <h3>${esc(e.title)}</h3>${e.summary ? `<p>${esc(e.summary)}</p>` : ""}
-        <p class="links">${link(e.url, `<i class="${ICON.site}"></i> Lire l’article`, external(e.url))}</p>
-      </article>`));
+    document.querySelectorAll("#veille .veille-inner").forEach((panel, i) => {
+      const id = subs[i].id || String(i);
+      const shown = (items || []).filter((e) => e.subject === id).slice(0, V.autoCount || 6);
+      if (!shown.length) return;
+      panel.querySelector(".feed").insertAdjacentHTML("beforeend",
+        `<h3 class="feed-title">${esc(V.autoTitle)}${updated ? ` · mis à jour le ${fr(updated)}` : ""}</h3>` +
+        each(shown, (e) => `<article class="entry auto">
+          <p class="meta">${esc(fr(e.date))} · ${esc(e.source)}</p>
+          <h3>${esc(e.title)}</h3>${e.summary ? `<p>${esc(e.summary)}</p>` : ""}
+          <p class="links">${link(e.url, `<i class="${ICON.site}"></i> Lire l’article`, external(e.url))}</p>
+        </article>`));
+    });
   } catch (err) { /* hors ligne ou ouvert en local : on garde les notes manuelles */ }
 }
 

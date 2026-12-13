@@ -54,10 +54,10 @@ const SITE = {
     title: "Présentation",
     paragraphs: [
       "Étudiant en BTS SIO option SISR (Solutions d’Infrastructure, Systèmes et Réseaux), je prépare mon diplôme en alternance chez Saint-Gobain.",
-      "[À compléter : ce qui t’a amené vers les systèmes et réseaux, ce que tu aimes dans ce métier]",
-      "[À compléter : ton objectif après le BTS (poursuite d’études, poste visé…)]",
+      "J’ai toujours été intéressé par les technologies de l’information et de la communication, en particulier par les systèmes et les réseaux.",
+      "mes objectifs sont de devenir un professionnel compétent dans le domaine de l’administration des systèmes et des réseaux, capable de concevoir, déployer et maintenir des infrastructures informatiques sécurisées et performantes.",
     ],
-    diagramCaption: "Mes domaines, en réseau.",
+    diagramCaption: "",
     // Parcours de formation
     formation: [
       {
@@ -75,9 +75,9 @@ const SITE = {
     skills: [
       {
         name: "Systèmes",
-        items: ["Windows","Linux","Active Directory"],
+        items: ["Windows", "Linux", "Active Directory"],
       },
-      { name: "Réseaux", items: ["[TCP/IP, VLAN, routage…]"] },
+    { name: "Réseaux", items: ["Routage", "VLAN"] },
       { name: "Virtualisation", items: ["Virtualbox"] },
       { name: "Sécurité", items: ["Sauvegardes", "droits d’accès"] },
       { name: "Supervision", items: ["ServiceNow"] },
@@ -87,11 +87,9 @@ const SITE = {
   /* ---------- Expérience ---------- */
   experience: {
     title: "Expérience",
-    intro:
-      "Mon alternance, où j’applique en entreprise ce que j’apprends en cours.",
     items: [
       {
-        period: "Août 2026 – présent",
+        period: "Août 2026 – Présent",
         role: "Support IT de proximité",
         company: "Saint-Gobain",
         place: "Tour Saint-Gobain, Courbevoie",
@@ -103,6 +101,31 @@ const SITE = {
           "Déploiement et maintenance de postes",
         ],
         tools: ["ServiceNow", "Active Directory", "Microsoft 365"],
+      },
+      {
+        period: "Mai 2025 – Décembre 2025",
+        role: "Responsable adjoint fleuriste",
+        company: "Atelier Fleurie",
+        place: "Levallois-Perret",
+        summary:
+          "Assurer la gestion de l’équipe et la coordination des plannings. Participer à l’organisation de l’espace de vente et à la mise en place des produits.",
+        missions: [
+          "Coordination des plannings et gestion de 5 collaborateurs",
+          "Organisation de l’espace de vente",
+        ],
+      },
+      {
+        period: "Septembre 2024 – Avril 2025",
+        role: "Responsable fleuriste",
+        company: "Au nom de la rose",
+        place: "Puteaux",
+        summary:
+          "Gestion de l’équipe et des stocks, mise en place de vitrines attractives et suivi des ventes.",
+        missions: [
+          "Conception et mise en place de vitrines attractives",
+          "Formation et encadrement d'une équipe de 3 collaborateurs",
+          "Gestion des stocks et des fournisseurs",
+        ],
       },
       /* Pour ajouter un stage ou un autre poste, copie le bloc ci-dessus. */
     ],
@@ -268,61 +291,80 @@ const SITE = {
   },
 
   /* ---------- Veille technologique ---------- */
+  // Plusieurs sujets possibles : chaque sujet = un bloc { ... } dans "subjects".
+  // Pour ajouter un 3e sujet, copie un bloc, change son id (unique, sans espace) et son contenu.
   veille: {
     title: "Veille technologique",
     intro:
-      "",
+      "Rester informé des évolutions qui touchent les infrastructures et la cybersécurité.",
     subjectLabel: "Sujet suivi",
-    subject: "Les véhicules autonomes",
-    why: "Un véhicule autonome n'est pas simplement une voiture équipée de capteurs : c'est un véritable système informatique mobile qui doit communiquer, traiter des données et échanger des informations en permanence.",
     toolsTitle: "Outils de veille",
-    tools: [
-      { name: "Feedly", url: "" },
-      { name: "alertes Google", url: "" },
-    ],
     sourcesTitle: "Sources suivies",
-    sources: [
-      { name: "ADAS & autonomous Vehicle", url: "" },
-      { name: "Automotive World", url: "" },
-    ],
-    entriesTitle: "",
-
-    /* --- Flux automatiques (RSS) ---
-       Colle ici l’adresse RSS des sites que tu suis. Une tâche GitHub les lit
-       chaque jour et le site affiche les derniers articles tout seul.
-       (Sur un site : cherche l’icône RSS, ou ajoute /feed ou /rss à l’adresse.) */
-    autoTitle: "Dernières publications",
-    autoCount: 4, // nombre d’articles affichés
+    // entriesTitle: "Mes notes de veille",
+    autoTitle: "Dernières publications (automatique)",
+    autoCount: 6, // nombre d’articles automatiques affichés par sujet
     feedsFile: "./veille.json",
-    feeds: [
+
+    subjects: [
       {
-        name: "The Guardian",
-        url: "https://www.theguardian.com/technology/self-driving-cars/rss",
-      }, // à vérifier
-      {
-        name: "ADAS & autonomous Vehicle",
-        url: "https://www.autonomousvehicleinternational.com/feed",
+        id: "voitureAuto", // identifiant unique : ne le change pas une fois les flux en place
+        name: "Les véhicules autonomes", // texte du bouton et titre de la carte
+        why: "Un véhicule autonome n'est pas simplement une voiture équipée de capteurs : c'est un véritable système informatique mobile qui doit communiquer, traiter des données et échanger des informations en permanence.",
+        tools: [
+          { name: "Feedly", url: "" },
+          { name: "Alertes Google", url: "" },
+        ],
+        sources: [
+          { name: "ADAS & autonomous Vehicle", url: "https://www.autonomousvehicleinternational.com" },
+          { name: "The Guardian", url: "https://www.theguardian.com/technology/self-driving-cars" },
+        ],
+        /* Flux RSS lus chaque jour par la tâche GitHub : colle ici l’adresse RSS de tes sources.
+           (Sur un site : cherche l’icône RSS, ou ajoute /feed ou /rss à l’adresse.) */
+        feeds: [
+          {
+            name: "The Guardian",
+            url: "https://www.theguardian.com/technology/self-driving-cars/rss",
+          }, // à vérifier
+          {
+            name: "ADAS & autonomous Vehicle",
+            url: "https://www.autonomousvehicleinternational.com/feed",
+          },
+        ],
+        // // Tes notes écrites à la main
+        // entries: [
+        //   {
+        //     date: "[JJ/MM/AAAA]",
+        //     title: "[Titre de l’article ou de l’actualité]",
+        //     source: "[Source]",
+        //     url: "",
+        //     summary: "[À compléter : ce que tu en retiens, en deux phrases]",
+        //   },
+        // ],
       },
       {
-        name: "Automotive World",
-        url: "https://www.automotiveworld.com/feed/",
+        id: "Linux",
+        name: "Linux",
+        why: "Linux est un système d’exploitation libre et open source, utilisé dans de nombreux domaines, des serveurs aux appareils embarqués. Il est essentiel de suivre son évolution pour comprendre les nouvelles fonctionnalités, les mises à jour de sécurité et les tendances dans le monde de l’informatique.",
+        tools: [
+          { name: "Feedly", url: "" },
+          { name: "Alertes Google", url: "" },
+        ],
+        sources: [{ name: "Linux insider", url: "https://www.linuxinsider.com" },
+          { name: "Linux journal", url: "https://www.linuxjournal.com" }
+        ],
+        feeds: [{ name: "Linux insider", url: "https://www.linuxinsider.com/rss-feed" },
+          { name: "Linux journal", url: "https://www.linuxjournal.com/node/feed" }
+        ],
+        // entries: [
+        //   {
+        //     date: "[JJ/MM/AAAA]",
+        //     title: "[Titre de l’article ou de l’actualité]",
+        //     source: "[Source]",
+        //     url: "",
+        //     summary: "[À compléter]",
+        //   },
+        // ],
       },
-    ],
-    entries: [
-      // {
-      //   date: "[JJ/MM/AAAA]",
-      //   title: "[Titre de l’article ou de l’actualité]",
-      //   source: "[Source]",
-      //   url: "",
-      //   summary: "[À compléter : ce que tu en retiens, en deux phrases]",
-      // },
-      // {
-      //   date: "[JJ/MM/AAAA]",
-      //   title: "[Titre de l’article ou de l’actualité]",
-      //   source: "[Source]",
-      //   url: "",
-      //   summary: "[À compléter]",
-      // },
     ],
   },
 
