@@ -1,10 +1,10 @@
 :root {
-  --g950: #05231a;
-  --g900: #07301f;
-  --g800: #0b4028;
-  --g700: #115a38;
-  --g600: #18794a;
-  --link: #8fe3b4;
+  --g950: #061B16;
+  --g900: #09271D;
+  --g800: #103A2A;
+  --g700: #18563B;
+  --g600: #268354;
+  --link: #8DE6B5;
   --link-dim: rgb(143 227 180 / 0.22);
   --text: #eef7f0;
   --muted: rgb(238 247 240 / 0.7);
@@ -14,6 +14,10 @@
   --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   --wrap: 1180px;
   --pad: clamp(1.25rem, 5vw, 3rem);
+}
+
+::marker{
+  color:transparent;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -104,6 +108,8 @@ section { padding: clamp(4rem, 9vw, 7rem) var(--pad); }
 @keyframes blink { 50% { opacity: 0; } }
 
 /* ---------- About ---------- */
+
+
 .about { background-color: var(--g900); }
 .about-inner { max-width: var(--wrap); margin-inline: auto; display: grid; gap: 3rem; align-items: center; }
 .about h2, .section-head h2 { font-size: clamp(3rem, 8vw, 5.5rem); font-weight: 800; letter-spacing: -0.04em; margin-bottom: 1.5rem; }
