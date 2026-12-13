@@ -1,4 +1,261 @@
 {
-  "updated": "2026-12-13T18:23:29.987Z",
-  "items": []
+  "updated": "2026-12-13T18:52:09.914Z",
+  "items": [
+    {
+      "title": "Valeo and Wayve collaborate on Level 2++ driving platform",
+      "url": "https://www.autonomousvehicleinternational.com/news/testing/valeo-and-wayve-collaborate-on-level-2-driving-platform.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-11T10:00:32.000Z",
+      "summary": "Valeo and Wayve have announced a technical collaboration to pre-integrate the Wayve AI Driver with Valeo’s automotive-grade system architecture and automated parking capabilities. The collaboration marks a further step…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "AI4AR Concept Group launched to develop AUTOSAR AI standardization concepts",
+      "url": "https://www.autonomousvehicleinternational.com/news/legislation/ai4ar-concept-group-launched-to-develop-autosar-ai-standardization-concepts.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-10T14:05:00.000Z",
+      "summary": "Virtual Vehicle is leading a new AUTOSAR (AUTomotive Open System ARchitecture) concept group focused on integrating artificial intelligence and machine learning into the AUTOSAR standard. The initiative aims to…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "FocalPoint launches second-generation S-GNSS Auto positioning software",
+      "url": "https://www.autonomousvehicleinternational.com/news/localization-gnss/focalpoint-launches-second-generation-s-gnss-auto-positioning-software.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-10T09:52:53.000Z",
+      "summary": "FocalPoint has launched S-GNSS Auto Gen 2, the latest version of its satellite positioning software for automotive applications. The updated software offers greater flexibility and wider signal support, and is now…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "dSPACE demonstrates AI-led automation of automotive testing",
+      "url": "https://www.autonomousvehicleinternational.com/news/ai-sensor-fusion/dspace-demonstrates-ai-led-automation-of-automotive-testing.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-10T09:21:20.000Z",
+      "summary": "AI can do much more than just assist developers with individual tasks. dSPACE is showcasing a specification-driven, agent-based workflow in which AI supports the entire process, from requirements through development to…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Level 4 Robocar enters series production at VinFast plant",
+      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/level-4-robocar-enters-series-production-at-vinfast-plant.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-09T13:07:28.000Z",
+      "summary": "Tensor has reached start of production (SOP) for its Robocar, an autonomous vehicle designed for both private ownership and robotaxi operations. Series production began on November 28 at VinFast’s manufacturing plant in…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Swedish research project tests electrified tracked autonomous vehicle in winter conditions",
+      "url": "https://www.autonomousvehicleinternational.com/news/testing/swedish-research-project-tests-electrified-tracked-autonomous-vehicle-in-winter-conditions.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-07T12:56:10.000Z",
+      "summary": "Between December 1 and 3, a self-driving, electrified tracked vehicle was tested in Hällnäs and Vindeln in Västerbotten as part of a research project led by the Swedish National Road and Transport Research Institute…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Keolis and Renault launch autonomous shuttle service in France",
+      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/keolis-and-renault-launch-autonomous-shuttle-service-in-france.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-07T12:17:40.000Z",
+      "summary": "Keolis and Renault Group have launched an autonomous transportation service in France, with residents of and visitors to the town of Châteauroux now able to travel on self-driving shuttles connecting the SNCF railway…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Empiric Earth launches open weight autonomy and safety model trained on 110,000 hours of video",
+      "url": "https://www.autonomousvehicleinternational.com/news/safety/empiric-earth-launches-open-weight-autonomy-and-safety-model-trained-on-110000-hours-of-video.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-04T14:44:18.000Z",
+      "summary": "Empiric Earth has released BADAS 3, an AI model designed to improve vehicle safety and autonomous driving, for anyone to download and use via Hugging Face. Trained on real-world driving videos, the model predicts…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+      "source": "The Guardian",
+      "date": "2026-11-30T06:00:30.000Z",
+      "summary": "His nerve-racking ride showed why automated taxis are being pulled from US freeways. Yet plans for the capital’s labyrinthine streets are still forging ahead Over the past 20 years, tens of billions of dollars have been…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Waymo pulls driverless taxis from freeways across the US after California ban",
+      "url": "https://www.theguardian.com/technology/2026/nov/18/waymo-pulls-driverless-taxis-us-freeways",
+      "source": "The Guardian",
+      "date": "2026-11-18T22:05:49.000Z",
+      "summary": "The autonomous driving company suspended driverless taxi rides on US highways days after California banned the vehicles on its own freeways Waymo has stopped offering driverless taxi rides on freeways across the US…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "California bans Waymo self-driving cars from freeways",
+      "url": "https://www.theguardian.com/technology/2026/nov/17/california-waymo-banned-freeways",
+      "source": "The Guardian",
+      "date": "2026-11-17T23:14:12.000Z",
+      "summary": "State DMV says vehicles pose ‘imminent hazard’ after cars entered closed zone and tried to bypass highway patrol California has banned Waymo’s autonomous vehicles from state freeways, saying they pose an “imminent…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Tesla to wind down Cybertruck production as Elon Musk focuses on robotics and AI",
+      "url": "https://www.theguardian.com/technology/2026/nov/06/tesla-to-wind-down-cybertruck-production-as-elon-musk-focuses-on-robotics-and-ai",
+      "source": "The Guardian",
+      "date": "2026-11-06T12:38:05.000Z",
+      "summary": "Decision made in order for factory in Texas to be used for Cybercab, the carmaker’s self-driving taxi Elon Musk has announced that Tesla will wind down production of its Cybertruck, marking the end of a failed effort to…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Sadiq Khan calls for cap on numbers of robotaxis on London streets",
+      "url": "https://www.theguardian.com/technology/2026/nov/01/sadiq-khan-calls-cap-numbers-robotaxis-london-streets",
+      "source": "The Guardian",
+      "date": "2026-11-01T10:00:09.000Z",
+      "summary": "Mayor questions impact on air quality, congestion and jobs as government poised to allow driverless vehicles in capital London’s mayor has called for a cap on the numbers of robotaxis on its streets, with the UK…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Tesla beats earnings projections after Musk floats SpaceX merger plan",
+      "url": "https://www.theguardian.com/technology/2026/oct/21/elon-musk-tesla-spacex",
+      "source": "The Guardian",
+      "date": "2026-10-21T23:03:16.000Z",
+      "summary": "Musk says ‘there’s a lot of merit’ to potential merger that would require approval of 50% of all Tesla shareholders, but declined to elaborate Investors were paying close attention to Tesla ’s third-quarter earnings…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "‘We should all be worried’: calls grow to limit London rollout of robotaxis",
+      "url": "https://www.theguardian.com/uk-news/2026/oct/16/london-driverless-robotaxis-uber-drivers-wayve-tfl-licences",
+      "source": "The Guardian",
+      "date": "2026-10-16T11:00:46.000Z",
+      "summary": "Protest planned at Wayve HQ as Uber drivers fear for their future and city’s politicians demand TfL should have power over licences For passengers in Britain who want to try the latest ride, robotaxis are eagerly…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Uber begins self-driving robotaxi trial in Manchester",
+      "url": "https://www.theguardian.com/technology/2026/oct/14/uber-self-driving-robotaxi-trial-manchester",
+      "source": "The Guardian",
+      "date": "2026-10-14T13:11:35.000Z",
+      "summary": "Company hails first step in rolling out technology across UK as first autonomous vehicles take to city’s streets Uber has begun a trial of autonomous vehicles on the streets of Manchester as it looks to bring robotaxis…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Linux 7.5 Lays the Groundwork for Native Apple M4 Pro, M4 Max, and M5 Mac Support",
+      "url": "https://www.linuxjournal.com/content/linux-75-lays-groundwork-native-apple-m4-pro-m4-max-and-m5-mac-support",
+      "source": "Linux journal",
+      "date": "2026-12-10T17:00:00.000Z",
+      "summary": "by George Whittaker Linux kernel developers are expanding native support for Apple Silicon with a new collection of Device Tree updates targeting the Apple M4 Pro, M4 Max, and M5 processors. Submitted on December 10,…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Raspberry Pi 5 Introduces Deep Sleep With Sub-Watt Power Consumption and Instant System Resume",
+      "url": "https://www.linuxjournal.com/content/raspberry-pi-5-introduces-deep-sleep-sub-watt-power-consumption-and-instant-system-resume",
+      "source": "Linux journal",
+      "date": "2026-12-08T17:00:00.000Z",
+      "summary": "by George Whittaker Raspberry Pi has introduced preview support for suspend-to-RAM on its latest generation of single-board computers, bringing a long-awaited power management capability to the Raspberry Pi 5, Compute…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Nono Sandbox Limits What AI Agents Can Access",
+      "url": "https://www.linuxinsider.com/story/nono-sandbox-limits-what-ai-agents-can-access-177850.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-12-07T20:46:32.000Z",
+      "summary": "An AI agent deleted a database that could not be recovered. Nolabs co-founder Luke Hinds explains how that incident inspired Nono. The post Nono Sandbox Limits What AI Agents Can Access appeared first on LinuxInsider .",
+      "subject": "Linux"
+    },
+    {
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "source": "Linux journal",
+      "date": "2026-12-03T17:00:00.000Z",
+      "summary": "by George Whittaker Alpine Linux has released Alpine Linux 3.25.0 , introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution.…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Linux Closes the 5.x Chapter as Its Last Two Long-Term Support Kernels Retire",
+      "url": "https://www.linuxjournal.com/content/linux-closes-5x-chapter-its-last-two-long-term-support-kernels-retire",
+      "source": "Linux journal",
+      "date": "2026-12-01T17:00:00.000Z",
+      "summary": "by George Whittaker The Linux kernel project has officially ended upstream maintenance for the Linux 5.10 and Linux 5.15 long-term support (LTS) kernel series, marking the conclusion of active upstream development…",
+      "subject": "Linux"
+    },
+    {
+      "title": "CIQ Challenges the Traditional Enterprise Linux Sales Model",
+      "url": "https://www.linuxinsider.com/story/ciq-challenges-the-traditional-enterprise-linux-sales-model-177844.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-11-30T14:00:12.000Z",
+      "summary": "CIQ President Bjorn Hovland discusses how self-service purchasing and modular software adoption can help enterprises manage procurement challenges and deploy AI and HPC workloads. The post CIQ Challenges the Traditional…",
+      "subject": "Linux"
+    },
+    {
+      "title": "systemd Enters the Rust Era With Version 263-rc1 and New Linux Security Tools",
+      "url": "https://www.linuxjournal.com/content/systemd-enters-rust-era-version-263-rc1-and-new-linux-security-tools",
+      "source": "Linux journal",
+      "date": "2026-11-27T17:00:00.000Z",
+      "summary": "by George Whittaker The systemd project has reached a significant development milestone with the release of systemd 263-rc1 , introducing its first component written in Rust alongside a substantial collection of…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Valve's Proton 11.0-3 Brings 15 More Games to Linux With Better VR, Controller, and Graphics Support",
+      "url": "https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support",
+      "source": "Linux journal",
+      "date": "2026-11-24T17:00:00.000Z",
+      "summary": "by George Whittaker Valve has released Proton 11.0-3 , a substantial update to its open-source compatibility layer for running Windows games on Linux and SteamOS. Released on November 24, 2026, the latest stable version…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Linux Multikernel Project Reaches ARM64, Bringing Independent Kernels to the Same Physical Machine",
+      "url": "https://www.linuxjournal.com/content/linux-multikernel-project-reaches-arm64-bringing-independent-kernels-same-physical-machine",
+      "source": "Linux journal",
+      "date": "2026-11-19T17:00:00.000Z",
+      "summary": "by George Whittaker The Multikernel Linux project has reached an important milestone with the release of mklinux 7.0-mk5 , introducing native ARM64 support and expanding its experimental architecture beyond traditional…",
+      "subject": "Linux"
+    },
+    {
+      "title": "GNU Boot Takes On Proprietary BIOS With FSF Backing: Q&A",
+      "url": "https://www.linuxinsider.com/story/gnu-boot-takes-on-proprietary-bios-with-fsf-backing-qa-177840.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-11-19T13:00:43.000Z",
+      "summary": "A free operating system can still depend on proprietary code to start. GNU Boot's maintainers explain what it takes to give users control from power-on. The post GNU Boot Takes On Proprietary BIOS With FSF Backing: Q&A…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Rust-Powered RAM Disks Move Closer to the Linux Kernel With New rbrd Driver",
+      "url": "https://www.linuxjournal.com/content/rust-powered-ram-disks-move-closer-linux-kernel-new-rbrd-driver",
+      "source": "Linux journal",
+      "date": "2026-11-17T17:00:00.000Z",
+      "summary": "by George Whittaker Linux kernel developers have proposed a new RAM-backed block device driver written in Rust, expanding the language's role in low-level storage infrastructure. Submitted on November 17, 2026, the…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Rocky Linux Founder Takes On AI's Training Data Problem",
+      "url": "https://www.linuxinsider.com/story/rocky-linux-founder-takes-on-ais-training-data-problem-177835.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-11-10T14:00:09.000Z",
+      "summary": "Rocky Linux founder Greg Kurtzer wants to make AI training data easier to trace, inspect, and reuse. His OpenWALDO project brings open-source practices to the problem. The post Rocky Linux Founder Takes On AI's Training…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Collabora Office 26.04 Adds AI With User-Controlled Data Access",
+      "url": "https://www.linuxinsider.com/story/collabora-office-26-04-adds-ai-with-user-controlled-data-access-177822.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-10-28T17:40:38.000Z",
+      "summary": "AI can help with the document without getting unrestricted access to it. Collabora Office 26.04 puts provider choice and document permissions in users' hands. The post Collabora Office 26.04 Adds AI With User-Controlled…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Edera Brings AI Agent Sandboxing to Kubernetes",
+      "url": "https://www.linuxinsider.com/story/edera-brings-ai-agent-sandboxing-to-kubernetes-177809.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-10-20T17:00:19.000Z",
+      "summary": "Pause it, clone it, run it again. Project Lunchbox aims to give developers sandbox convenience while keeping AI workloads on infrastructure they control. The post Edera Brings AI Agent Sandboxing to Kubernetes appeared…",
+      "subject": "Linux"
+    },
+    {
+      "title": "Why AI Incident Response Still Needs Tribal Knowledge",
+      "url": "https://www.linuxinsider.com/story/why-ai-incident-response-still-needs-tribal-knowledge-177808.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-10-12T19:00:33.000Z",
+      "summary": "A fix that worked before can make the next outage worse. AI incident response needs access to engineers' hard-earned lessons — and a way to recognize when those lessons no longer apply. The post Why AI Incident Response…",
+      "subject": "Linux"
+    },
+    {
+      "title": "PostgreSQL 19 Takes Aim at Disruptive Database Maintenance",
+      "url": "https://www.linuxinsider.com/story/postgresql-19-takes-aim-at-disruptive-database-maintenance-177788.html?rss=1",
+      "source": "Linux insider",
+      "date": "2026-09-21T17:00:47.000Z",
+      "summary": "From reclaiming wasted storage to simplifying replication, PostgreSQL 19 gives database administrators more ways to manage large installations and keep applications running. The post PostgreSQL 19 Takes Aim at…",
+      "subject": "Linux"
+    }
+  ]
 }
