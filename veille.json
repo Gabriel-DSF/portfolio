@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-15T00:39:52.336Z",
+  "updated": "2026-12-16T01:56:17.489Z",
   "items": [
+    {
+      "title": "Five tech predictions for 2026: which came true and which fell short?",
+      "url": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
+      "source": "The Guardian",
+      "date": "2026-12-15T15:47:23.000Z",
+      "summary": "Some predictions proved spot-on, while others fell flat as datacenters faced backlash, AI reshaped workplaces and self-driving cars hit roadblocks This was originally published in TechScape, a newsletter about how…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Hyundai Europe expands virtual vehicle development with new driving simulator",
+      "url": "https://www.autonomousvehicleinternational.com/news/simulation/hyundai-europe-expands-virtual-vehicle-development-with-new-driving-simulator.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-15T10:05:50.000Z",
+      "summary": "The Hyundai Motor Europe Technical Center (HMETC) has installed an Ansible Motion Delta S3 dynamic simulator to support its development of future-oriented vehicles. Driving simulators have become a cornerstone of modern…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Kodiak AI begins daily commercial, driverless highway trucking service",
+      "url": "https://www.autonomousvehicleinternational.com/news/trucks/kodiak-ai-begins-daily-commercial-driverless-highway-trucking-service.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-15T09:37:53.000Z",
+      "summary": "Kodiak AI, Inc. has begun daily driverless long-haul trucking services, conducting driverless operations for Inter IKEA Group every day between Dallas and Houston, Texas, without a human inside the cab. This milestone…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Roobot! last-mile delivery robot takes to the streets of San Francisco",
+      "url": "https://www.autonomousvehicleinternational.com/news/last-mile-delivery/roobot-last-mile-delivery-robot-takes-to-the-streets-of-san-francisco.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-15T09:11:05.000Z",
+      "summary": "Hyprlabs Inc, the AI-native robotics company led by Zoox co-founder Tim Kentley Klay, has debuted Roobot!, a restaurant delivery robot that can travel on roads, sidewalks and indoors. The company states that Roobot!…",
+      "subject": "voitureAuto"
+    },
+    {
+      "title": "Kanematsu invests in South Korean autonomous driving developer A2Z",
+      "url": "https://www.autonomousvehicleinternational.com/news/mobility-solutions/kanematsu-invests-in-south-korean-autonomous-driving-developer-a2z.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-14T11:00:17.000Z",
+      "summary": "Kanematsu has announced that it has invested in A2Z, a South Korean developer of autonomous driving technologies and vehicles, to further strengthen their strategic partnership and promote the deployment of autonomous…",
+      "subject": "voitureAuto"
+    },
     {
       "title": "Valeo and Wayve collaborate on Level 2++ driving platform",
       "url": "https://www.autonomousvehicleinternational.com/news/testing/valeo-and-wayve-collaborate-on-level-2-driving-platform.html",
@@ -31,38 +71,6 @@
       "source": "ADAS & autonomous Vehicle",
       "date": "2026-12-10T09:21:20.000Z",
       "summary": "AI can do much more than just assist developers with individual tasks. dSPACE is showcasing a specification-driven, agent-based workflow in which AI supports the entire process, from requirements through development to…",
-      "subject": "voitureAuto"
-    },
-    {
-      "title": "Level 4 Robocar enters series production at VinFast plant",
-      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/level-4-robocar-enters-series-production-at-vinfast-plant.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-09T13:07:28.000Z",
-      "summary": "Tensor has reached start of production (SOP) for its Robocar, an autonomous vehicle designed for both private ownership and robotaxi operations. Series production began on November 28 at VinFast’s manufacturing plant in…",
-      "subject": "voitureAuto"
-    },
-    {
-      "title": "Swedish research project tests electrified tracked autonomous vehicle in winter conditions",
-      "url": "https://www.autonomousvehicleinternational.com/news/testing/swedish-research-project-tests-electrified-tracked-autonomous-vehicle-in-winter-conditions.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-07T12:56:10.000Z",
-      "summary": "Between December 1 and 3, a self-driving, electrified tracked vehicle was tested in Hällnäs and Vindeln in Västerbotten as part of a research project led by the Swedish National Road and Transport Research Institute…",
-      "subject": "voitureAuto"
-    },
-    {
-      "title": "Keolis and Renault launch autonomous shuttle service in France",
-      "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/keolis-and-renault-launch-autonomous-shuttle-service-in-france.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-07T12:17:40.000Z",
-      "summary": "Keolis and Renault Group have launched an autonomous transportation service in France, with residents of and visitors to the town of Châteauroux now able to travel on self-driving shuttles connecting the SNCF railway…",
-      "subject": "voitureAuto"
-    },
-    {
-      "title": "Empiric Earth launches open weight autonomy and safety model trained on 110,000 hours of video",
-      "url": "https://www.autonomousvehicleinternational.com/news/safety/empiric-earth-launches-open-weight-autonomy-and-safety-model-trained-on-110000-hours-of-video.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-04T14:44:18.000Z",
-      "summary": "Empiric Earth has released BADAS 3, an AI model designed to improve vehicle safety and autonomous driving, for anyone to download and use via Hugging Face. Trained on real-world driving videos, the model predicts…",
       "subject": "voitureAuto"
     },
     {
@@ -122,12 +130,12 @@
       "subject": "voitureAuto"
     },
     {
-      "title": "Uber begins self-driving robotaxi trial in Manchester",
-      "url": "https://www.theguardian.com/technology/2026/oct/14/uber-self-driving-robotaxi-trial-manchester",
-      "source": "The Guardian",
-      "date": "2026-10-14T13:11:35.000Z",
-      "summary": "Company hails first step in rolling out technology across UK as first autonomous vehicles take to city’s streets Uber has begun a trial of autonomous vehicles on the streets of Manchester as it looks to bring robotaxis…",
-      "subject": "voitureAuto"
+      "title": "Etnavk Opens a New Chapter for Vulkan Graphics on Embedded Vivante Hardware",
+      "url": "https://www.linuxjournal.com/content/etnavk-opens-new-chapter-vulkan-graphics-embedded-vivante-hardware",
+      "source": "Linux journal",
+      "date": "2026-12-15T17:00:00.000Z",
+      "summary": "by George Whittaker The Linux open-source graphics ecosystem is expanding with the development of Etnavk, a new Vulkan driver targeting Vivante graphics processors. Revealed on December 14, 2026, the project is being…",
+      "subject": "Linux"
     },
     {
       "title": "Linux 7.5 Lays the Groundwork for Native Apple M4 Pro, M4 Max, and M5 Mac Support",
@@ -207,14 +215,6 @@
       "source": "Linux insider",
       "date": "2026-11-19T13:00:43.000Z",
       "summary": "A free operating system can still depend on proprietary code to start. GNU Boot's maintainers explain what it takes to give users control from power-on. The post GNU Boot Takes On Proprietary BIOS With FSF Backing: Q&A…",
-      "subject": "Linux"
-    },
-    {
-      "title": "Rust-Powered RAM Disks Move Closer to the Linux Kernel With New rbrd Driver",
-      "url": "https://www.linuxjournal.com/content/rust-powered-ram-disks-move-closer-linux-kernel-new-rbrd-driver",
-      "source": "Linux journal",
-      "date": "2026-11-17T17:00:00.000Z",
-      "summary": "by George Whittaker Linux kernel developers have proposed a new RAM-backed block device driver written in Rust, expanding the language's role in low-level storage infrastructure. Submitted on November 17, 2026, the…",
       "subject": "Linux"
     },
     {
