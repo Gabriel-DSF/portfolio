@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T01:56:17.489Z",
+  "updated": "2026-12-16T16:43:58.102Z",
   "items": [
+    {
+      "title": "Berlin startup claims to match Nvidia’s newest driving model at a 50th of the size",
+      "url": "https://www.autonomousvehicleinternational.com/news/ai-sensor-fusion/berlin-start-up-claims-to-match-nvidias-newest-driving-model-at-a-50th-of-the-size.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-16T08:34:40.000Z",
+      "summary": "Yaak, a Berlin-based physical AI company of around 20 people, claims it has matched Nvidia’s newest in-car AI model on a driving benchmark Nvidia built, despite using a model around 50 times smaller and training on 200x…",
+      "subject": "voitureAuto"
+    },
     {
       "title": "Five tech predictions for 2026: which came true and which fell short?",
       "url": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
@@ -63,14 +71,6 @@
       "source": "ADAS & autonomous Vehicle",
       "date": "2026-12-10T09:52:53.000Z",
       "summary": "FocalPoint has launched S-GNSS Auto Gen 2, the latest version of its satellite positioning software for automotive applications. The updated software offers greater flexibility and wider signal support, and is now…",
-      "subject": "voitureAuto"
-    },
-    {
-      "title": "dSPACE demonstrates AI-led automation of automotive testing",
-      "url": "https://www.autonomousvehicleinternational.com/news/ai-sensor-fusion/dspace-demonstrates-ai-led-automation-of-automotive-testing.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-10T09:21:20.000Z",
-      "summary": "AI can do much more than just assist developers with individual tasks. dSPACE is showcasing a specification-driven, agent-based workflow in which AI supports the entire process, from requirements through development to…",
       "subject": "voitureAuto"
     },
     {
