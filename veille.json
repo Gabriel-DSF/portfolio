@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T12:26:56.051Z",
+  "updated": "2026-12-18T12:01:43.485Z",
   "items": [
+    {
+      "title": "‘Voice to motion’ cockpit digital assistant to debut at CES",
+      "url": "https://www.autonomousvehicleinternational.com/news/ai-sensor-fusion/voice-to-motion-cockpit-digital-assistant-to-debut-at-ces.html",
+      "source": "ADAS & autonomous Vehicle",
+      "date": "2026-12-17T13:00:33.000Z",
+      "summary": "Bosch and Microsoft have collaborated on the release of an AI-powered assistant – Bosch’s Ally.Cockpit – that connects productivity and personalized experiences with the vehicle itself. The assistant can understand…",
+      "subject": "voitureAuto"
+    },
     {
       "title": "Berlin startup claims to match Nvidia’s newest driving model at a 50th of the size",
       "url": "https://www.autonomousvehicleinternational.com/news/ai-sensor-fusion/berlin-start-up-claims-to-match-nvidias-newest-driving-model-at-a-50th-of-the-size.html",
@@ -66,14 +74,6 @@
       "subject": "voitureAuto"
     },
     {
-      "title": "FocalPoint launches second-generation S-GNSS Auto positioning software",
-      "url": "https://www.autonomousvehicleinternational.com/news/localization-gnss/focalpoint-launches-second-generation-s-gnss-auto-positioning-software.html",
-      "source": "ADAS & autonomous Vehicle",
-      "date": "2026-12-10T09:52:53.000Z",
-      "summary": "FocalPoint has launched S-GNSS Auto Gen 2, the latest version of its satellite positioning software for automotive applications. The updated software offers greater flexibility and wider signal support, and is now…",
-      "subject": "voitureAuto"
-    },
-    {
       "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
       "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
       "source": "The Guardian",
@@ -128,6 +128,14 @@
       "date": "2026-10-16T11:00:46.000Z",
       "summary": "Protest planned at Wayve HQ as Uber drivers fear for their future and city’s politicians demand TfL should have power over licences For passengers in Britain who want to try the latest ride, robotaxis are eagerly…",
       "subject": "voitureAuto"
+    },
+    {
+      "title": "Systemd Enters the Rust Era With Version 263 and a Stronger Linux Security Foundation",
+      "url": "https://www.linuxjournal.com/content/systemd-enters-rust-era-version-263-and-stronger-linux-security-foundation",
+      "source": "Linux journal",
+      "date": "2026-12-17T17:00:00.000Z",
+      "summary": "by George Whittaker Systemd has officially released version 263 on December 17, 2026, marking a significant milestone in the development of one of the most widely used system and service management platforms in the…",
+      "subject": "Linux"
     },
     {
       "title": "Etnavk Opens a New Chapter for Vulkan Graphics on Embedded Vivante Hardware",
@@ -199,14 +207,6 @@
       "source": "Linux journal",
       "date": "2026-11-24T17:00:00.000Z",
       "summary": "by George Whittaker Valve has released Proton 11.0-3 , a substantial update to its open-source compatibility layer for running Windows games on Linux and SteamOS. Released on November 24, 2026, the latest stable version…",
-      "subject": "Linux"
-    },
-    {
-      "title": "Linux Multikernel Project Reaches ARM64, Bringing Independent Kernels to the Same Physical Machine",
-      "url": "https://www.linuxjournal.com/content/linux-multikernel-project-reaches-arm64-bringing-independent-kernels-same-physical-machine",
-      "source": "Linux journal",
-      "date": "2026-11-19T17:00:00.000Z",
-      "summary": "by George Whittaker The Multikernel Linux project has reached an important milestone with the release of mklinux 7.0-mk5 , introducing native ARM64 support and expanding its experimental architecture beyond traditional…",
       "subject": "Linux"
     },
     {
