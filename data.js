@@ -188,12 +188,12 @@ const SITE = {
           {
             type: "site",
             label: "Voir le site",
-            href: "https://neo-glam.github.io/adminboard/",
+            href: "https://Gabriel-DSF.github.io/adminboard/",
           },
           {
             type: "code",
             label: "Code",
-            href: "https://github.com/Neo-Glam/adminboard",
+            href: "https://github.com/Gabriel-DSF/adminboard",
           },
         ],
       },
@@ -210,12 +210,12 @@ const SITE = {
           {
             type: "site",
             label: "Voir le site",
-            href: "https://neo-glam.github.io/Weather-app/",
+            href: "https://Gabriel-DSF.github.io/Weather-app/",
           },
           {
             type: "code",
             label: "Code",
-            href: "https://github.com/Neo-Glam/Weather-app",
+            href: "https://github.com/Gabriel-DSF/Weather-app",
           },
         ],
       },
@@ -232,12 +232,12 @@ const SITE = {
           {
             type: "site",
             label: "Voir le site",
-            href: "https://neo-glam.github.io/Etch-a-Sketch/",
+            href: "https://Gabriel-DSF.github.io/Etch-a-Sketch/",
           },
           {
             type: "code",
             label: "Code",
-            href: "https://github.com/Neo-Glam/Etch-a-Sketch",
+            href: "https://github.com/Gabriel-DSF/Etch-a-Sketch",
           },
         ],
       },
@@ -254,12 +254,12 @@ const SITE = {
           {
             type: "site",
             label: "Voir le site",
-            href: "https://neo-glam.github.io/RestaurantPage/",
+            href: "https://Gabriel-DSF.github.io/RestaurantPage/",
           },
           {
             type: "code",
             label: "Code",
-            href: "https://github.com/Neo-Glam/RestaurantPage",
+            href: "https://github.com/Gabriel-DSF/RestaurantPage",
           },
         ],
       },
@@ -276,12 +276,12 @@ const SITE = {
           {
             type: "site",
             label: "Voir le site",
-            href: "https://neo-glam.github.io/todo-list/",
+            href: "https://Gabriel-DSF.github.io/todo-list/",
           },
           {
             type: "code",
             label: "Code",
-            href: "https://github.com/Neo-Glam/todo-list",
+            href: "https://github.com/Gabriel-DSF/todo-list",
           },
         ],
       },
@@ -295,7 +295,7 @@ const SITE = {
         imageAlt: "Échiquier en bois avec des pièces noires et blanches",
         tags: ["JavaScript", "Algorithmes"],
         links: [
-          { type: "code", label: "Code", href: "https://github.com/Neo-Glam" },
+          { type: "code", label: "Code", href: "https://github.com/Gabriel-DSF/knighTravail" },
         ],
       },
     ],

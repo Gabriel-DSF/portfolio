@@ -20,8 +20,6 @@ Mon objectif est de continuer à progresser, de relever de nouveaux défis techn
 ###  Développement
 - Developpement web
 - Git/Github
-- 
-- 
 ---
 
 ## Mes projets
@@ -30,12 +28,12 @@ Voici quelques projets réalisés au cours de mon apprentissage :
 
 | Projet | Description | Technologies |
 |---|---|---|
-| [Adminboard](https://github.com/Neo-Glam/adminboard) | Interface de réseau social fictif | HTML, CSS |
-| [Weather App](https://github.com/Neo-Glam/Weather-app) | Application météo utilisant une API | JavaScript, API |
-| [Etch A Sketch](https://github.com/Neo-Glam/Etch-a-Sketch) | Application de dessin interactive | JavaScript |
-| [Restaurant Page](https://github.com/Neo-Glam/RestaurantPage) | Site multipage dynamique | JavaScript |
-| [To Do It!](https://github.com/Neo-Glam/todo-list) | Application de gestion de tâches | JavaScript |
-| [Le chemin du cavalier](https://github.com/Neo-Glam) | Algorithme de recherche de chemin | JavaScript |
+| [Adminboard](https://github.com/Gabriel-DSF/adminboard) | Interface de réseau social fictif | HTML, CSS |
+| [Weather App](https://github.com/Gabriel-DSF/Weather-app) | Application météo utilisant une API | JavaScript, API |
+| [Etch A Sketch](https://github.com/Gabriel-DSF/Etch-a-Sketch) | Application de dessin interactive | JavaScript |
+| [Restaurant Page](https://github.com/Gabriel-DSF/RestaurantPage) | Site multipage dynamique | JavaScript |
+| [To Do It!](https://github.com/Gabriel-DSF/todo-list) | Application de gestion de tâches | JavaScript |
+| [Le chemin du cavalier](https://github.com/Gabriel-DSF) | Algorithme de recherche de chemin | JavaScript |
 
 ---
 
