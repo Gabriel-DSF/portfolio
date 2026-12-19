@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:20:48.542Z",
+  "updated": "2026-12-19T11:32:07.381Z",
   "items": [
     {
       "title": "‘Voice to motion’ cockpit digital assistant to debut at CES",
@@ -130,6 +130,14 @@
       "subject": "voitureAuto"
     },
     {
+      "title": "How Ascend Agency Creates a Strong SEO Foundation for Press Placement",
+      "url": "https://www.linuxjournal.com/content/how-ascend-agency-creates-strong-seo-foundation-press-placement",
+      "source": "Linux journal",
+      "date": "2026-12-18T17:00:00.000Z",
+      "summary": "by George Whittaker Search visibility grows from the relationship between credible coverage, healthy websites, and the signals that connect the two. A press placement can give a company a burst of attention, a credible…",
+      "subject": "Linux"
+    },
+    {
       "title": "Systemd Enters the Rust Era With Version 263 and a Stronger Linux Security Foundation",
       "url": "https://www.linuxjournal.com/content/systemd-enters-rust-era-version-263-and-stronger-linux-security-foundation",
       "source": "Linux journal",
@@ -199,14 +207,6 @@
       "source": "Linux journal",
       "date": "2026-11-27T17:00:00.000Z",
       "summary": "by George Whittaker The systemd project has reached a significant development milestone with the release of systemd 263-rc1 , introducing its first component written in Rust alongside a substantial collection of…",
-      "subject": "Linux"
-    },
-    {
-      "title": "Valve's Proton 11.0-3 Brings 15 More Games to Linux With Better VR, Controller, and Graphics Support",
-      "url": "https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support",
-      "source": "Linux journal",
-      "date": "2026-11-24T17:00:00.000Z",
-      "summary": "by George Whittaker Valve has released Proton 11.0-3 , a substantial update to its open-source compatibility layer for running Windows games on Linux and SteamOS. Released on November 24, 2026, the latest stable version…",
       "subject": "Linux"
     },
     {
