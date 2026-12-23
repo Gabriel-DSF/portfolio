@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:32:26.452Z",
+  "updated": "2026-12-23T13:09:58.134Z",
   "items": [
     {
       "title": "‘Voice to motion’ cockpit digital assistant to debut at CES",
@@ -130,6 +130,14 @@
       "subject": "voitureAuto"
     },
     {
+      "title": "Linux Infrastructure and the Practical Side of Blockchain Adoption",
+      "url": "https://www.linuxjournal.com/content/linux-infrastructure-and-practical-side-blockchain-adoption",
+      "source": "Linux journal",
+      "date": "2026-12-22T17:00:00.000Z",
+      "summary": "by George Whittaker Linux has become a key environment for developers building and running blockchain-connected applications, from distributed nodes to smart contract services and cryptographic verification tools. While…",
+      "subject": "Linux"
+    },
+    {
       "title": "How Ascend Agency Creates a Strong SEO Foundation for Press Placement",
       "url": "https://www.linuxjournal.com/content/how-ascend-agency-creates-strong-seo-foundation-press-placement",
       "source": "Linux journal",
@@ -199,14 +207,6 @@
       "source": "Linux insider",
       "date": "2026-11-30T14:00:12.000Z",
       "summary": "CIQ President Bjorn Hovland discusses how self-service purchasing and modular software adoption can help enterprises manage procurement challenges and deploy AI and HPC workloads. The post CIQ Challenges the Traditional…",
-      "subject": "Linux"
-    },
-    {
-      "title": "systemd Enters the Rust Era With Version 263-rc1 and New Linux Security Tools",
-      "url": "https://www.linuxjournal.com/content/systemd-enters-rust-era-version-263-rc1-and-new-linux-security-tools",
-      "source": "Linux journal",
-      "date": "2026-11-27T17:00:00.000Z",
-      "summary": "by George Whittaker The systemd project has reached a significant development milestone with the release of systemd 263-rc1 , introducing its first component written in Rust alongside a substantial collection of…",
       "subject": "Linux"
     },
     {
